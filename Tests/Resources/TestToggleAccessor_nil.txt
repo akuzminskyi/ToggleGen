@@ -61,6 +61,16 @@ extension TestToggleAccessor {
         set { manager.set(.string(newValue), for: TestVariables.stringToggle2) }
     }
 
+    var objectToggle: Object {
+        get { manager.value(for: TestVariables.objectToggle).objectValue! }
+        set { manager.set(.object(newValue), for: TestVariables.objectToggle) }
+    }
+
+    var emptyObjectToggle: Object {
+        get { manager.value(for: TestVariables.emptyObjectToggle).objectValue! }
+        set { manager.set(.object(newValue), for: TestVariables.emptyObjectToggle) }
+    }
+
 }
 
 // swiftlint:enable file_length

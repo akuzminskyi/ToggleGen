@@ -47,6 +47,16 @@
       "metadata": {
         "propertyName": "userDefinedStringToggle"
       }
+    },
+    {
+      "variable": "object_toggle",
+      "object": {
+        "key": "value"
+      }
+    },
+    {
+      "variable": "empty_object_toggle",
+      "object": {}
     }
   ]
 }

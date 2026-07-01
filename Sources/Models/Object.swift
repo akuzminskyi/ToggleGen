@@ -16,10 +16,6 @@ struct Object: Equatable, Decodable {
                 }
                 map[key] = item
             }
-            if map.isEmpty {
-                throw DecodingError.dataCorruptedError(in: container, debugDescription: "Empty object. Invalid data.")
-            }
-            
             self.map = map
         } else {
             throw DecodingError.dataCorruptedError(in: container, debugDescription: "Unsupported type. Invalid data.")

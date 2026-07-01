@@ -24,6 +24,10 @@ enum TestVariables {
 
     static let stringToggle2 = "string_toggle_2"
 
+    static let objectToggle = "object_toggle"
+
+    static let emptyObjectToggle = "empty_object_toggle"
+
 }
 
 // swiftlint:enable file_length
